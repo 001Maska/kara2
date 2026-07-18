@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>KardanAdam Buz | İstanbul'da 7/24 Buz Teslimatı — Torba, Bardak & Kalıp Buz</title>
+<meta name="description" content="KardanAdam Buz, Avcılar merkezli üretimle İstanbul geneline 4 kg torba buz, 650 gr mini poşet, bardak buz ve kalıp buz için 7/24 teslimat sunar. WhatsApp'tan sipariş verin.">
+<meta name="theme-color" content="#06090D">
+<meta property="og:title" content="KardanAdam Buz | İstanbul'da 7/24 Buz Teslimatı">
+<meta property="og:description" content="Avcılar merkezli üretim, İstanbul geneline 7/24 hijyenik buz teslimatı. WhatsApp'tan sipariş verin.">
+<meta property="og:locale" content="tr_TR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06090D;
+  --bg-2:#0B1118;
+  --panel:#101823;
+  --line:rgba(148,199,226,.14);
+  --white:#F4FAFD;
+  --frost:#9FC9DE;
+  --mute:#6E8CA0;
+  --ice:#4FC8EC;
+  --ice-hi:#8FE2FA;
+  --ice-deep:#1B7FA8;
+  --wa:#25D366;
+  --disp:'Archivo',sans-serif;
+  --body:'Inter',sans-serif;
+  --radius:16px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);background:var(--bg);color:var(--white);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+
+/* strip */
+.strip{background:#04070A;color:var(--frost);font-size:12.5px;padding:8px 0;border-bottom:1px solid var(--line)}
+.strip .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.live{display:flex;align-items:center;gap:8px;font-weight:700;letter-spacing:.06em}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--ice);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(79,200,236,.55)}70%{box-shadow:0 0 0 9px rgba(79,200,236,0)}100%{box-shadow:0 0 0 0 rgba(79,200,236,0)}}
+.strip .phones{display:flex;gap:16px}
+.strip a{color:var(--white);font-weight:700}
+@media(max-width:640px){.strip .phones a:last-child{display:none}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:rgba(6,9,13,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px}
+.logo{display:flex;align-items:center;gap:11px}
+.logo .name{font-family:var(--disp);font-weight:850;font-size:19px;letter-spacing:.03em;line-height:1.05}
+.logo .sub{display:block;font-weight:600;font-size:10px;letter-spacing:.2em;color:var(--frost);text-transform:uppercase;font-family:var(--body)}
+.navlinks{display:flex;gap:28px;font-size:14.5px;font-weight:600;color:var(--frost)}
+.navlinks a:hover{color:var(--ice-hi)}
+@media(max-width:860px){.navlinks{display:none}}
+.nav-cta{display:inline-flex;align-items:center;gap:8px;background:var(--wa);color:#fff;font-weight:800;font-size:14px;padding:11px 20px;border-radius:999px;transition:transform .15s}
+.nav-cta:hover{transform:translateY(-1px)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 480px at 78% 18%, rgba(79,200,236,.14), transparent 60%),
+  radial-gradient(700px 500px at 10% 90%, rgba(27,127,168,.12), transparent 60%),
+  var(--bg)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:76px;padding-bottom:86px}
+@media(max-width:920px){.hero .wrap{grid-template-columns:1fr;padding-top:56px;text-align:center}.hero-ctas{justify-content:center}.hero-stats{justify-content:center}.badge-row{justify-content:center}}
+.badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:24px}
+.badge{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);background:rgba(16,24,35,.6);color:var(--frost);border-radius:999px;padding:7px 15px;font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-family:var(--disp);font-stretch:114%;font-weight:880;font-size:clamp(38px,5.6vw,66px);line-height:1.01;letter-spacing:-.015em;margin-bottom:20px}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,#FFFFFF 15%,var(--ice-hi) 55%,var(--ice) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--frost);font-size:clamp(16px,1.8vw,18.5px);max-width:520px}
+@media(max-width:920px){.hero p{margin:0 auto}}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:16px;padding:16px 28px;border-radius:14px;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-wa{background:var(--wa);color:#fff;box-shadow:0 10px 34px rgba(37,211,102,.32)}
+.btn-ghost{background:rgba(255,255,255,.06);border:1px solid var(--line);color:#fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:30px;margin-top:46px}
+.hstat b{display:block;font-family:var(--disp);font-weight:850;font-size:23px;color:#fff}
+.hstat span{font-size:12.5px;color:var(--mute);font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+.hero-art{position:relative;display:flex;justify-content:center}
+.hero-art svg{width:min(420px,86vw);height:auto;filter:drop-shadow(0 30px 60px rgba(79,200,236,.18))}
+.float{animation:float 5.5s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+
+/* marquee band */
+.band{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg-2);overflow:hidden;padding:14px 0}
+.band-track{display:flex;gap:54px;white-space:nowrap;animation:slide 26s linear infinite;font-family:var(--disp);font-weight:750;font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--frost)}
+.band-track span::before{content:"❄";color:var(--ice);margin-right:14px}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* sections */
+section{padding:88px 0}
+.eyebrow{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--ice);margin-bottom:14px}
+.sec-title{font-family:var(--disp);font-stretch:108%;font-weight:850;font-size:clamp(28px,4vw,44px);line-height:1.08;margin-bottom:16px;letter-spacing:-.01em}
+.sec-lead{max-width:640px;color:var(--frost);font-size:16.5px}
+
+/* products */
+.pgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(265px,1fr));gap:22px;margin-top:52px}
+.pcard{background:linear-gradient(180deg,var(--panel),#0C1420);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s;display:flex;flex-direction:column}
+.pcard:hover{transform:translateY(-6px);border-color:rgba(79,200,236,.45);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.pshot{background:
+  radial-gradient(340px 200px at 50% 105%, rgba(79,200,236,.22), transparent 70%),
+  linear-gradient(180deg,#0D1520,#0A1119);
+  display:flex;align-items:flex-end;justify-content:center;padding:30px 20px 0;height:270px;border-bottom:1px solid var(--line)}
+.pshot svg{height:100%;width:auto;max-width:100%}
+.pbody{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
+.pbody .for{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ice);margin-bottom:7px}
+.pbody h3{font-family:var(--disp);font-weight:800;font-size:20px;margin-bottom:7px}
+.pbody p{font-size:14px;color:var(--frost);flex:1}
+.pbody .order{display:inline-flex;align-items:center;gap:7px;margin-top:16px;font-size:14px;font-weight:800;color:var(--wa)}
+.pbody .order:hover{gap:11px}
+
+/* process */
+.process{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:50px}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px}
+.step .k{font-family:var(--disp);font-weight:850;font-size:13px;color:var(--ice);letter-spacing:.16em;margin-bottom:14px}
+.step h3{font-family:var(--disp);font-weight:750;font-size:17.5px;margin-bottom:8px}
+.step p{font-size:14px;color:var(--frost)}
+.hands{margin-top:36px;display:inline-flex;align-items:center;gap:12px;background:rgba(79,200,236,.08);border:1px solid rgba(79,200,236,.35);border-radius:999px;padding:13px 24px;font-weight:700;font-size:15px;color:var(--ice-hi)}
+
+/* certs */
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:50px}
+.cert{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,border-color .2s}
+.cert:hover{transform:translateY(-5px);border-color:rgba(79,200,236,.45)}
+.cert .paper{padding:28px 24px 22px;position:relative;background:linear-gradient(170deg,rgba(79,200,236,.07),transparent 55%)}
+.cert .seal{position:absolute;top:20px;right:20px;opacity:.95}
+.cert h3{font-family:var(--disp);font-weight:750;font-size:16px;line-height:1.35;max-width:80%}
+.cert .no{font-family:var(--disp);font-weight:850;font-size:21px;letter-spacing:.05em;color:var(--ice-hi);margin-top:14px}
+.cert .meta{padding:16px 24px 20px;font-size:13.5px;color:var(--frost);border-top:1px solid var(--line)}
+.cert-note{margin-top:28px;font-size:13.5px;color:var(--mute);display:flex;gap:9px}
+
+/* coverage */
+.cov{background:var(--bg-2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.chiprow{display:flex;flex-wrap:wrap;gap:11px;margin-top:36px}
+.chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:11px 21px;font-weight:700;font-size:14px;color:var(--frost)}
+
+/* cta */
+.cta{text-align:center;position:relative;overflow:hidden;background:
+  radial-gradient(700px 380px at 50% 120%, rgba(79,200,236,.2), transparent 65%), var(--bg)}
+.cta h2{font-family:var(--disp);font-stretch:112%;font-weight:880;font-size:clamp(30px,5vw,52px);line-height:1.05;margin-bottom:16px}
+.cta p{color:var(--frost);max-width:520px;margin:0 auto 34px;font-size:17px}
+
+/* contact */
+.contact .cols{display:grid;grid-template-columns:1fr 1fr;gap:44px;margin-top:44px}
+@media(max-width:860px){.contact .cols{grid-template-columns:1fr}}
+.crow{display:flex;gap:16px;padding:19px 0;border-bottom:1px solid var(--line)}
+.crow .ci{width:46px;height:46px;flex-shrink:0;border-radius:12px;background:rgba(79,200,236,.1);border:1px solid var(--line);display:flex;align-items:center;justify-content:center}
+.crow b{display:block;font-family:var(--disp);font-weight:750;font-size:15.5px}
+.crow span{font-size:14.5px;color:var(--frost)}
+.crow a{font-weight:700;color:var(--ice-hi);font-size:14.5px}
+.mapwrap{position:relative;border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;min-height:380px;background:var(--panel)}
+.mapwrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0;filter:saturate(.85) contrast(1.02)}
+.dir-btn{position:absolute;left:14px;bottom:14px;z-index:2;display:inline-flex;align-items:center;gap:8px;background:rgba(6,9,13,.92);backdrop-filter:blur(8px);border:1px solid rgba(79,200,236,.45);color:var(--ice-hi);font-weight:800;font-size:14px;padding:11px 18px;border-radius:999px;transition:transform .15s,background .15s}
+.dir-btn:hover{transform:translateY(-2px);background:rgba(6,9,13,1)}
+@media(max-width:860px){.mapwrap{min-height:320px}}
+
+/* footer */
+footer{background:#04070A;border-top:1px solid var(--line);color:var(--mute);padding:56px 0 120px;font-size:14px}
+footer .cols{display:flex;flex-wrap:wrap;justify-content:space-between;gap:32px}
+footer b{color:#fff;font-family:var(--disp)}
+footer a{color:var(--frost)}
+
+/* wa */
+.wa-float{position:fixed;right:28px;bottom:28px;z-index:60;width:62px;height:62px;border-radius:50%;background:var(--wa);display:flex;align-items:center;justify-content:center;box-shadow:0 12px 34px rgba(37,211,102,.45);transition:transform .15s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(4,7,10,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.wa-bar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:800;font-size:15px;padding:14px;border-radius:13px}
+.wa-bar .b-wa{background:var(--wa);color:#fff}
+.wa-bar .b-call{background:rgba(255,255,255,.09);color:#fff;border:1px solid var(--line)}
+@media(max-width:860px){.wa-bar{display:flex}.wa-float{display:none}footer{padding-bottom:160px}}
+
+
+/* ── quick order modal ── */
+.qo-overlay{position:fixed;inset:0;z-index:100;background:rgba(2,4,6,.72);backdrop-filter:blur(6px);display:none;align-items:flex-end;justify-content:center;padding:0}
+.qo-overlay.open{display:flex}
+@media(min-width:700px){.qo-overlay{align-items:center;padding:30px}}
+.qo{background:#0B1118;border:1px solid var(--line);width:100%;max-width:640px;max-height:94vh;overflow-y:auto;border-radius:22px 22px 0 0;padding:26px 24px calc(26px + env(safe-area-inset-bottom))}
+@media(min-width:700px){.qo{border-radius:22px;padding:32px 32px 30px}}
+.qo-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:20px}
+.qo-head h3{font-family:var(--disp);font-stretch:110%;font-weight:850;font-size:24px}
+.qo-close{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.07);border:1px solid var(--line);color:var(--frost);font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .15s}
+.qo-close:hover{background:rgba(255,255,255,.14)}
+.qo-steps{display:flex;align-items:center;gap:9px;flex-wrap:wrap;font-size:13.5px;font-weight:700;color:var(--ice-hi);margin-bottom:24px}
+.qo-steps .sn{width:22px;height:22px;border-radius:50%;background:rgba(79,200,236,.15);border:1px solid rgba(79,200,236,.5);display:inline-flex;align-items:center;justify-content:center;font-size:11.5px;margin-right:5px}
+.qo-steps .arr{color:var(--mute)}
+.qo-label{font-size:11.5px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);margin:20px 0 10px;display:flex;justify-content:space-between;align-items:center}
+.qo-label .hint{color:var(--ice);letter-spacing:.03em;text-transform:none;font-weight:700}
+.qo-prods{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.qo-prod{border:1px solid var(--line);background:var(--panel);border-radius:13px;padding:13px 14px;cursor:pointer;text-align:left;color:var(--white);font-family:var(--body);transition:border-color .15s,background .15s}
+.qo-prod b{display:block;font-family:var(--disp);font-weight:750;font-size:14.5px}
+.qo-prod span{font-size:11.5px;color:var(--mute);font-weight:600}
+.qo-prod.sel{border-color:var(--ice);background:rgba(79,200,236,.1)}
+.qo-prod.sel span{color:var(--ice-hi)}
+.qty-row{display:flex;align-items:center;gap:14px}
+.qty-btn{width:52px;height:52px;border-radius:13px;border:1px solid var(--line);background:var(--panel);color:var(--white);font-size:24px;font-weight:700;cursor:pointer;transition:border-color .15s,background .15s;flex-shrink:0}
+.qty-btn:hover{border-color:var(--ice)}
+.qty-btn:disabled{opacity:.35;cursor:not-allowed}
+.qty-disp{flex:1;text-align:center;background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:10px 8px}
+.qty-disp b{display:block;font-family:var(--disp);font-weight:850;font-size:22px;color:#fff}
+.qty-disp span{font-size:12.5px;font-weight:700;color:var(--ice-hi)}
+.qo-chips{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.qo-chip{border:1px solid var(--line);background:transparent;color:var(--frost);border-radius:999px;padding:7px 15px;font-size:12.5px;font-weight:700;cursor:pointer;transition:border-color .15s,color .15s}
+.qo-chip:hover{border-color:var(--ice);color:var(--ice-hi)}
+.qo-days{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.qo-day{border:1px solid var(--line);background:var(--panel);color:var(--white);border-radius:13px;padding:14px 8px;font-family:var(--disp);font-weight:800;font-size:14px;letter-spacing:.08em;cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+.qo-day.sel{border-color:var(--ice);background:rgba(79,200,236,.12);color:var(--ice-hi)}
+.qo-date{margin-top:10px;display:none}
+.qo-date.show{display:block}
+.qo-input{width:100%;background:var(--panel);border:1px solid var(--line);border-radius:13px;color:var(--white);font-family:var(--body);font-size:15px;padding:14px 16px;outline:none;transition:border-color .15s}
+.qo-input:focus{border-color:var(--ice)}
+.qo-input::placeholder{color:var(--mute)}
+textarea.qo-input{resize:vertical;min-height:76px}
+.qo-send{width:100%;margin-top:24px;display:flex;align-items:center;justify-content:center;gap:10px;background:var(--wa);color:#fff;font-family:var(--body);font-weight:800;font-size:16.5px;padding:17px;border-radius:15px;border:none;cursor:pointer;box-shadow:0 10px 30px rgba(37,211,102,.3);transition:transform .15s}
+.qo-send:hover{transform:translateY(-2px)}
+.qo-call{width:100%;margin-top:10px;display:flex;align-items:center;justify-content:center;gap:9px;background:transparent;border:1px solid var(--line);color:var(--white);font-family:var(--body);font-weight:800;font-size:15px;padding:15px;border-radius:15px;cursor:pointer}
+.qo-preview{margin-top:16px;font-size:12.5px;color:var(--mute);background:var(--panel);border:1px dashed var(--line);border-radius:12px;padding:12px 14px;line-height:1.7;white-space:pre-line}
+body.qo-lock{overflow:hidden}
+
+@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+a:focus-visible{outline:3px solid var(--ice);outline-offset:3px;border-radius:6px}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="bagBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E9F6FC" stop-opacity=".95"/>
+      <stop offset=".45" stop-color="#C8E8F5" stop-opacity=".88"/>
+      <stop offset="1" stop-color="#9FD3EA" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="cube" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDFEFF"/>
+      <stop offset="1" stop-color="#BFE4F2"/>
+    </linearGradient>
+    <linearGradient id="bandBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E3A57"/>
+      <stop offset="1" stop-color="#071B2E"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<div class="strip">
+  <div class="wrap">
+    <div class="live"><span class="dot"></span> ŞU AN ÜRETİMDEYİZ · 7/24</div>
+    <div class="phones">
+      <a href="tel:+902126950970">0212 695 09 70</a>
+      <a href="tel:+905354149707">0535 414 97 07</a>
+    </div>
+  </div>
+</div>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="KardanAdam Buz">
+      <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+        <circle cx="20" cy="20" r="18.5" stroke="#4FC8EC" stroke-width="2"/>
+        <path d="M20 7v26M9 13.5l22 13M31 13.5l-22 13M20 7l-3.2 4M20 7l3.2 4M20 33l-3.2-4M20 33l3.2-4" stroke="#9FC9DE" stroke-width="1.7" stroke-linecap="round"/>
+      </svg>
+      <span class="name">KARDANADAM<span class="sub">Buz İmalat & Satış</span></span>
+    </a>
+    <div class="navlinks">
+      <a href="#urunler">Ürünler</a>
+      <a href="#uretim">Üretim</a>
+      <a href="#belgeler">Belgelerimiz</a>
+      <a href="#iletisim">İletişim</a>
+    </div>
+    <a class="nav-cta" href="#" data-order="">WhatsApp Sipariş</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div>
+      <div class="badge-row">
+        <span class="badge">❄ Avcılar Üretim Tesisi</span>
+        <span class="badge">İstanbul Geneli Teslimat</span>
+      </div>
+      <h1>İstanbul'un buzu<br><em>7/24 yolda.</em></h1>
+      <p>Bar, restoran, cafe ve marketlere gıda mühendisi denetiminde, el değmeden üretilmiş hijyenik buz. Gece 2'de arayın — buzunuz yola çıksın.</p>
+      <div class="hero-ctas">
+        <a class="btn btn-wa" href="#" data-order="">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.2c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.5Z"/></svg>
+          WhatsApp'tan Sipariş Ver
+        </a>
+        <a class="btn btn-ghost" href="#urunler">Ürünleri Gör</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><b>7/24</b><span>Üretim & Teslimat</span></div>
+        <div class="hstat"><b>2009</b><span>'dan beri İstanbul'da</span></div>
+        <div class="hstat"><b>%100</b><span>El Değmeden Üretim</span></div>
+      </div>
+    </div>
+
+    <!-- HERO PRODUCT RENDER: 4 kg bag -->
+    <div class="hero-art">
+      <svg class="float" viewBox="0 0 340 430" fill="none" aria-label="KardanAdam Kardeşler Sağlıklı Buz — 4 kg torba ambalajı">
+        <defs>
+          <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+            <stop offset=".5" stop-color="#fff" stop-opacity=".55"/>
+            <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <!-- top crimp -->
+        <rect x="96" y="14" width="148" height="24" rx="6" fill="#C7E4F2"/>
+        <path d="M100 20h140M100 26h140M100 32h140" stroke="#9CCBE0" stroke-width="2"/>
+        <!-- bag body -->
+        <path d="M78 40 C70 126 62 238 68 348 c2 34 22 58 102 58s100-24 102-58c6-110-2-222-10-308Z" fill="#F2FAFE" fill-opacity=".93" stroke="#9CCBE0" stroke-width="2"/>
+        <!-- ice cubes inside (lower half) -->
+        <g stroke="#FFFFFF" stroke-width="1.3" opacity=".85">
+          <rect x="88" y="286" width="50" height="50" rx="12" fill="url(#cube)" transform="rotate(-8 113 311)"/>
+          <rect x="146" y="298" width="54" height="54" rx="13" fill="url(#cube)" transform="rotate(6 173 325)"/>
+          <rect x="206" y="284" width="48" height="48" rx="12" fill="url(#cube)" transform="rotate(-12 230 308)"/>
+          <rect x="116" y="336" width="52" height="52" rx="13" fill="url(#cube)" transform="rotate(10 142 362)"/>
+          <rect x="182" y="342" width="48" height="48" rx="12" fill="url(#cube)" transform="rotate(-5 206 366)"/>
+          <rect x="90" y="222" width="42" height="42" rx="10" fill="url(#cube)" transform="rotate(14 111 243)" opacity=".55"/>
+          <rect x="214" y="216" width="40" height="40" rx="10" fill="url(#cube)" transform="rotate(-16 234 236)" opacity=".55"/>
+        </g>
+        <!-- PRINT (matches real bag) -->
+        <!-- snowman mascot -->
+        <g transform="translate(170 92)">
+          <circle cy="12" r="17" fill="#F7FBFF" stroke="#2A49A8" stroke-width="2.4"/>
+          <circle cy="-13" r="11.5" fill="#F7FBFF" stroke="#2A49A8" stroke-width="2.4"/>
+          <path d="M-11 -17 Q0 -33 11 -17 Z" fill="#2A49A8"/>
+          <rect x="-13" y="-19" width="26" height="4" rx="2" fill="#2A49A8"/>
+          <circle cx="-4" cy="-14" r="1.5" fill="#2A49A8"/>
+          <circle cx="4" cy="-14" r="1.5" fill="#2A49A8"/>
+          <path d="M0 -11 l7 2 -7 1.5Z" fill="#E8842B"/>
+          <circle cy="6" r="1.7" fill="#2A49A8"/>
+          <circle cy="13" r="1.7" fill="#2A49A8"/>
+          <circle cy="20" r="1.7" fill="#2A49A8"/>
+        </g>
+        <!-- brand -->
+        <text x="170" y="150" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="880" font-size="27" fill="#2A49A8" letter-spacing=".5">KARDANADAM<tspan font-size="11" dy="-12">®</tspan></text>
+        <text x="242" y="164" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="11" font-style="italic" fill="#2A49A8">Kardeşler</text>
+        <text x="170" y="188" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="11" fill="#2A49A8" letter-spacing="5">SAĞLIKLI</text>
+        <text x="170" y="217" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="880" font-size="29" fill="#2A49A8" letter-spacing="2">BUZ</text>
+        <text x="170" y="234" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="12.5" fill="#2A49A8" letter-spacing="3.2">CRYSTAL ICE</text>
+        <text x="170" y="251" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="9.5" fill="#2A49A8">www.kardanadambuz.com</text>
+        <!-- phone pill -->
+        <rect x="93" y="260" width="154" height="36" rx="18" fill="#2A49A8"/>
+        <text x="170" y="275" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="10.5" fill="#FFFFFF">☎ 0 212 695 09 70</text>
+        <text x="170" y="289" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="10.5" fill="#FFFFFF">0 535 414 97 07</text>
+        <!-- registration (red, like real bag) -->
+        <text x="170" y="313" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="7.8" fill="#C0392B">T.C. GIDA, TARIM VE HAYVANCILIK BAKANLIĞI</text>
+        <text x="170" y="325" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="9.2" fill="#C0392B">İŞLETME KAYIT NO: TR-34-K-004445</text>
+        <text x="170" y="338" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="7" fill="#2A49A8">TAM OTOMATİK ENTEGRE MAKİNALARDA EL DEĞMEDEN ÜRETİLMİŞTİR</text>
+        <text x="252" y="386" text-anchor="end" font-family="Inter,sans-serif" font-weight="800" font-size="12" fill="#2A49A8">Net 4 kg</text>
+        <!-- sheen -->
+        <path d="M96 54 C90 158 88 282 92 358 l24 6 C110 272 110 152 118 56Z" fill="url(#sheen)" opacity=".45"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<div class="band" aria-hidden="true">
+  <div class="band-track">
+    <span>7/24 Teslimat</span><span>El Değmeden Üretim</span><span>Gıda Mühendisi Denetimi</span><span>Amerikan Buz Makineleri</span><span>İthal Filtreleme</span><span>Soğuk Zincir</span>
+    <span>7/24 Teslimat</span><span>El Değmeden Üretim</span><span>Gıda Mühendisi Denetimi</span><span>Amerikan Buz Makineleri</span><span>İthal Filtreleme</span><span>Soğuk Zincir</span>
+  </div>
+</div>
+
+<section id="urunler">
+  <div class="wrap">
+    <span class="eyebrow">Ürünlerimiz</span>
+    <h2 class="sec-title">Ambalajıyla, ismiyle, işiyle: buz.</h2>
+    <p class="sec-lead">Dört format, tek standart: içme suyu kalitesinde, el değmeden paketlenmiş buz. İşletmenize uyanı seçin, WhatsApp'tan sipariş verin.</p>
+    <div class="pgrid">
+
+      <!-- 4kg bag -->
+      <div class="pcard">
+        <div class="pshot">
+          <svg viewBox="0 0 200 250" fill="none" aria-label="4 kg torba buz">
+            <rect x="58" y="6" width="84" height="15" rx="4" fill="#C7E4F2"/>
+            <path d="M48 21 C43 78 40 150 43 206 c1 22 14 36 57 36s56-14 57-36c3-56 0-128-5-185Z" fill="#F2FAFE" fill-opacity=".93" stroke="#9CCBE0" stroke-width="1.6"/>
+            <g stroke="#fff" stroke-width="1" opacity=".85">
+              <rect x="58" y="168" width="34" height="34" rx="8" fill="url(#cube)" transform="rotate(-8 75 185)"/>
+              <rect x="96" y="176" width="36" height="36" rx="9" fill="url(#cube)" transform="rotate(7 114 194)"/>
+              <rect x="130" y="164" width="32" height="32" rx="8" fill="url(#cube)" transform="rotate(-13 146 180)"/>
+              <rect x="76" y="198" width="34" height="34" rx="8" fill="url(#cube)" transform="rotate(11 93 215)"/>
+            </g>
+            <g transform="translate(100 52)">
+              <circle cy="8" r="10" fill="#F7FBFF" stroke="#2A49A8" stroke-width="1.8"/>
+              <circle cy="-7" r="7" fill="#F7FBFF" stroke="#2A49A8" stroke-width="1.8"/>
+              <path d="M-6.5 -9.5 Q0 -19 6.5 -9.5Z" fill="#2A49A8"/>
+              <path d="M0 -6 l4.5 1.3 -4.5 1Z" fill="#E8842B"/>
+            </g>
+            <text x="100" y="88" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="880" font-size="15" fill="#2A49A8">KARDANADAM</text>
+            <text x="138" y="98" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="6.5" font-style="italic" fill="#2A49A8">Kardeşler</text>
+            <text x="100" y="111" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="6" fill="#2A49A8" letter-spacing="3">SAĞLIKLI</text>
+            <text x="100" y="128" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="880" font-size="16" fill="#2A49A8" letter-spacing="1.2">BUZ</text>
+            <text x="100" y="138" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="6.8" fill="#2A49A8" letter-spacing="1.8">CRYSTAL ICE</text>
+            <text x="100" y="150" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="5" fill="#C0392B">İŞLETME KAYIT NO: TR-34-K-004445</text>
+            <text x="146" y="230" text-anchor="end" font-family="Inter,sans-serif" font-weight="800" font-size="8.5" fill="#2A49A8">Net 4 kg</text>
+          </svg>
+        </div>
+        <div class="pbody">
+          <div class="for">Club · Bar · Restoran · Cafe</div>
+          <h3>4 kg Torba Küp Buz</h3>
+          <p>Yoğun servis için baskılı, dayanıklı torbada küp buz. Gece teslimatlı düzenli abonelik yapılır.</p>
+          <a class="order" href="#" data-order="torba4">WhatsApp'tan sipariş →</a>
+        </div>
+      </div>
+
+      <!-- 650g mini -->
+      <div class="pcard">
+        <div class="pshot">
+          <svg viewBox="0 0 200 250" fill="none" aria-label="650 gr mini poşet buz">
+            <rect x="70" y="24" width="60" height="13" rx="3.5" fill="#C7E4F2"/>
+            <path d="M63 37 C59 82 57 140 59 184 c1 18 11 29 41 29s40-11 41-29c2-44 0-102-4-147Z" fill="#F2FAFE" fill-opacity=".93" stroke="#9CCBE0" stroke-width="1.5"/>
+            <g stroke="#fff" stroke-width=".9" opacity=".85">
+              <rect x="72" y="152" width="26" height="26" rx="6.5" fill="url(#cube)" transform="rotate(-9 85 165)"/>
+              <rect x="100" y="158" width="27" height="27" rx="7" fill="url(#cube)" transform="rotate(8 113 171)"/>
+              <rect x="84" y="178" width="26" height="26" rx="6.5" fill="url(#cube)" transform="rotate(-4 97 191)"/>
+            </g>
+            <g transform="translate(100 60)">
+              <circle cy="6.5" r="8" fill="#F7FBFF" stroke="#2A49A8" stroke-width="1.6"/>
+              <circle cy="-5.5" r="5.6" fill="#F7FBFF" stroke="#2A49A8" stroke-width="1.6"/>
+              <path d="M-5.2 -7.5 Q0 -15 5.2 -7.5Z" fill="#2A49A8"/>
+              <path d="M0 -4.8 l3.6 1 -3.6 .9Z" fill="#E8842B"/>
+            </g>
+            <text x="100" y="88" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="880" font-size="11.5" fill="#2A49A8">KARDANADAM</text>
+            <text x="129" y="96" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="5.5" font-style="italic" fill="#2A49A8">Kardeşler</text>
+            <text x="100" y="108" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="5" fill="#2A49A8" letter-spacing="2.4">SAĞLIKLI</text>
+            <text x="100" y="122" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="880" font-size="13" fill="#2A49A8" letter-spacing="1">BUZ</text>
+            <text x="100" y="131" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="5.6" fill="#2A49A8" letter-spacing="1.5">CRYSTAL ICE</text>
+            <text x="126" y="200" text-anchor="end" font-family="Inter,sans-serif" font-weight="800" font-size="7.5" fill="#2A49A8">Net 650 gr</text>
+          </svg>
+        </div>
+        <div class="pbody">
+          <div class="for">Market · Tekel Shop</div>
+          <h3>650 gr Mini Poşet</h3>
+          <p>Dolap ve raf satışı için pratik boy. Perakende noktalarına düzenli sevkiyat programı kurulur.</p>
+          <a class="order" href="#" data-order="mini650">WhatsApp'tan sipariş →</a>
+        </div>
+      </div>
+
+      <!-- cup ice -->
+      <div class="pcard">
+        <div class="pshot">
+          <svg viewBox="0 0 200 250" fill="none" aria-label="Bardak buz">
+            <path d="M60 70 a40 32 0 0 1 80 0Z" fill="#E4F3FA" stroke="#9CCBE0" stroke-width="1.6" opacity=".92"/>
+            <rect x="54" y="68" width="92" height="10" rx="5" fill="#C7E4F2"/>
+            <path d="M60 78 L73 232 a10 10 0 0 0 10 9h34a10 10 0 0 0 10-9L140 78Z" fill="#F2FAFE" fill-opacity=".9" stroke="#9CCBE0" stroke-width="1.6"/>
+            <g stroke="#fff" stroke-width=".9" opacity=".9">
+              <rect x="72" y="88" width="24" height="24" rx="6" fill="url(#cube)" transform="rotate(-10 84 100)"/>
+              <rect x="100" y="84" width="25" height="25" rx="6" fill="url(#cube)" transform="rotate(9 112 96)"/>
+              <rect x="82" y="110" width="25" height="25" rx="6" fill="url(#cube)" transform="rotate(5 94 122)"/>
+              <rect x="106" y="112" width="22" height="22" rx="5.5" fill="url(#cube)" transform="rotate(-7 117 123)"/>
+            </g>
+            <text x="100" y="152" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="880" font-size="12.5" fill="#2A49A8">KARDANADAM</text>
+            <text x="131" y="160" text-anchor="end" font-family="Inter,sans-serif" font-weight="700" font-size="5.5" font-style="italic" fill="#2A49A8">Kardeşler</text>
+            <text x="100" y="171" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="5.2" fill="#2A49A8" letter-spacing="2.4">SAĞLIKLI</text>
+            <text x="100" y="184" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="880" font-size="13" fill="#2A49A8" letter-spacing="1">BUZ</text>
+            <text x="100" y="193" text-anchor="middle" font-family="Inter,sans-serif" font-weight="600" font-size="5.8" fill="#2A49A8" letter-spacing="1.5">CRYSTAL ICE</text>
+            <!-- color snowman mascot (green beanie & scarf, like real cup) -->
+            <g transform="translate(100 213)">
+              <circle cy="6" r="9" fill="#FFFFFF" stroke="#B9CFDC" stroke-width="1.2"/>
+              <circle cy="-7" r="6.5" fill="#FFFFFF" stroke="#B9CFDC" stroke-width="1.2"/>
+              <path d="M-6 -9.5 Q0 -18 6 -9.5Z" fill="#2E7D32"/>
+              <circle cx="6" cy="-13" r="2" fill="#2E7D32"/>
+              <path d="M-6.5 -2 Q0 2 6.5 -2 l0 3.4 Q0 5.4 -6.5 1.4Z" fill="#2E7D32"/>
+              <circle cx="-2.2" cy="-8" r="1" fill="#333"/>
+              <circle cx="2.2" cy="-8" r="1" fill="#333"/>
+              <path d="M0 -6 l4.4 1.2 -4.4 1Z" fill="#E8842B"/>
+              <circle cy="4" r="1.1" fill="#555"/>
+              <circle cy="9" r="1.1" fill="#555"/>
+            </g>
+            <ellipse cx="100" cy="236" rx="19" ry="6.5" fill="#E8842B"/>
+            <text x="100" y="238.5" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="4.6" fill="#fff" letter-spacing=".6">SAFETY FIRST</text>
+          </svg>
+        </div>
+        <div class="pbody">
+          <div class="for">Etkinlik · Organizasyon · Catering</div>
+          <h3>Bardak Buz</h3>
+          <p>Kapaklı, servise hazır bardak buz — kokteyl barları, açık hava etkinlikleri ve ikramlar için.</p>
+          <a class="order" href="#" data-order="bardak">WhatsApp'tan sipariş →</a>
+        </div>
+      </div>
+
+      <!-- block ice -->
+      <div class="pcard">
+        <div class="pshot">
+          <svg viewBox="0 0 200 250" fill="none" aria-label="Kalıp buz">
+            <defs>
+              <linearGradient id="blockg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#EAF7FC" stop-opacity=".95"/>
+                <stop offset=".6" stop-color="#BCE3F3" stop-opacity=".9"/>
+                <stop offset="1" stop-color="#8FCBE4" stop-opacity=".92"/>
+              </linearGradient>
+            </defs>
+            <!-- iso block -->
+            <path d="M100 70 L172 102 100 134 28 102Z" fill="#F2FAFD" stroke="#8FC5DC" stroke-width="1.6"/>
+            <path d="M28 102 L100 134 100 226 28 194Z" fill="url(#blockg)" stroke="#8FC5DC" stroke-width="1.6"/>
+            <path d="M172 102 L100 134 100 226 172 194Z" fill="#A9D8EC" stroke="#8FC5DC" stroke-width="1.6"/>
+            <!-- inner glow / cracks -->
+            <path d="M64 118 L84 172M136 118 L120 176M100 140 L100 196" stroke="#FFFFFF" stroke-width="1.2" opacity=".7"/>
+            <!-- strap label -->
+            <path d="M28 138 L100 170 172 138 172 158 100 190 28 158Z" fill="url(#bandBlue)" opacity=".96"/>
+            <text x="100" y="169" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="850" font-size="11" fill="#fff" letter-spacing=".8">KARDANADAM</text>
+            <text x="100" y="177" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="4.6" font-style="italic" fill="#C9E8F5">Kardeşler</text>
+            <text x="100" y="185" text-anchor="middle" font-family="Inter,sans-serif" font-weight="700" font-size="5" fill="#8FE2FA" letter-spacing="2.2">SAĞLIKLI BUZ · KALIP</text>
+          </svg>
+        </div>
+        <div class="pbody">
+          <div class="for">Balıkçı · Nakliye · Sanayi</div>
+          <h3>Kalıp Buz</h3>
+          <p>Uzun süre erimeyen kalıp buz — soğuk zincir, taşıma ve yüksek hacimli soğutma için.</p>
+          <a class="order" href="#" data-order="kalip">WhatsApp'tan sipariş →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="process" id="uretim">
+  <div class="wrap">
+    <span class="eyebrow">Üretim Tesisimiz</span>
+    <h2 class="sec-title">El değmeden, denetim altında.</h2>
+    <p class="sec-lead">Kardanadam Kardeşler Buz Üretim Tesisleri'nde buz, ilk damladan pakete kadar insan eli değmeden üretilir.</p>
+    <div class="steps">
+      <div class="step"><div class="k">01 · SU</div><h3>İthal Filtreleme</h3><p>İçme suyu, yüksek kaliteli ithal filtreleme sisteminden geçirilir — "İnsani Tüketim Amaçlı Sular Hakkında Yönetmelik" şartlarına tam uyumlu.</p></div>
+      <div class="step"><div class="k">02 · MAKİNE</div><h3>Amerikan Buz Makineleri</h3><p>Yurt dışından getirilen Amerikan malı buz makineleriyle tam otomatik, entegre üretim hattı.</p></div>
+      <div class="step"><div class="k">03 · DENETİM</div><h3>Gıda Mühendisi Kontrolü</h3><p>Tüm üretim, Gıda Mühendisimizin denetiminde ve Türk Gıda Kodeksi'ne uygun yürütülür.</p></div>
+      <div class="step"><div class="k">04 · PAKET</div><h3>Hijyenik Paketleme</h3><p>Buz, hattan doğrudan baskılı ambalaja el değmeden paketlenir, soğuk zincirle teslim edilir.</p></div>
+    </div>
+    <div class="hands">🧊 Üretimin hiçbir aşamasında buza insan eli değmez.</div>
+  </div>
+</section>
+
+<section id="belgeler">
+  <div class="wrap">
+    <span class="eyebrow">Belgelerimiz</span>
+    <h2 class="sec-title">Kayıtlı, denetlenen, belgeli üretim.</h2>
+    <p class="sec-lead">Buz bir gıda ürünüdür. Bizim buzumuz, gıda mevzuatına tam uyumlu tesislerde, resmi kayıt altında üretilir.</p>
+    <div class="cgrid">
+      <div class="cert">
+        <div class="paper">
+          <span class="seal"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="none" stroke="#4FC8EC" stroke-width="2" stroke-dasharray="3.5 3.5"/><circle cx="22" cy="22" r="14" fill="rgba(79,200,236,.12)"/><path d="M15.5 22l4.5 4.5 9-9" stroke="#4FC8EC" stroke-width="2.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>T.C. Gıda, Tarım ve Hayvancılık Bakanlığı — İşletme Kayıt Belgesi</h3>
+          <div class="no">TR-34-K-004445</div>
+        </div>
+        <div class="meta">Resmi kayıtlı gıda işletmesi: Kardanadam Kardeşler Buz Üretim Tesisleri, Avcılar / İstanbul.</div>
+      </div>
+      <div class="cert">
+        <div class="paper">
+          <span class="seal"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="none" stroke="#4FC8EC" stroke-width="2" stroke-dasharray="3.5 3.5"/><circle cx="22" cy="22" r="14" fill="rgba(79,200,236,.12)"/><path d="M22 13v9l6.5 4" stroke="#4FC8EC" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></span>
+          <h3>Türk Gıda Kodeksi Uygunluğu</h3>
+          <div class="no">TAM UYUM</div>
+        </div>
+        <div class="meta">Üretimin tamamı Türk Gıda Kodeksi'ne uygun olarak Gıda Mühendisi denetiminde yürütülür.</div>
+      </div>
+      <div class="cert">
+        <div class="paper">
+          <span class="seal"><svg width="44" height="44" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="none" stroke="#4FC8EC" stroke-width="2" stroke-dasharray="3.5 3.5"/><circle cx="22" cy="22" r="14" fill="rgba(79,200,236,.12)"/><path d="M22 14c3.4 4 5.5 6.7 5.5 9.3a5.5 5.5 0 0 1-11 0c0-2.6 2.1-5.3 5.5-9.3Z" stroke="#4FC8EC" stroke-width="2.1" fill="none" stroke-linejoin="round"/></svg></span>
+          <h3>İnsani Tüketim Amaçlı Sular Yönetmeliği</h3>
+          <div class="no">İÇME SUYU KALİTESİ</div>
+        </div>
+        <div class="meta">Kullanılan su, yönetmelik şartlarını yüksek kaliteli ithal filtreleme sistemiyle karşılar.</div>
+      </div>
+    </div>
+    <div class="cert-note"><span>ℹ️</span><span>Belge asıllarını tesisimizde görebilir veya WhatsApp üzerinden talep edebilirsiniz. Denetim raporlarımız işletmelerle paylaşılır.</span></div>
+  </div>
+</section>
+
+<section class="cov">
+  <div class="wrap">
+    <span class="eyebrow">Hizmet Ağı</span>
+    <h2 class="sec-title">Gece açık olan herkese, İstanbul genelinde.</h2>
+    <div class="chiprow">
+      <span class="chip">🍸 Club & Bar</span>
+      <span class="chip">🍽️ Restoran</span>
+      <span class="chip">☕ Cafe</span>
+      <span class="chip">🏪 Market & Tekel</span>
+      <span class="chip">🎪 Etkinlik & Organizasyon</span>
+      <span class="chip">🐟 Balıkçı & Soğuk Zincir</span>
+      <span class="chip">🏨 Otel & Catering</span>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <h2>Buz bitti mi?<br>Bir mesaj yeter.</h2>
+    <p>Gece gündüz fark etmez — WhatsApp'tan yazın, buzunuz soğuk zincirle yola çıksın.</p>
+    <a class="btn btn-wa" href="#" data-order="">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.2c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.5Z"/></svg>
+      0535 414 97 07 — WhatsApp
+    </a>
+  </div>
+</section>
+
+<section class="contact" id="iletisim" style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">İletişim</span>
+    <h2 class="sec-title">Avcılar'dayız. Her saat.</h2>
+    <div class="cols">
+      <div>
+        <div class="crow">
+          <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 21s7-5.1 7-11a7 7 0 1 0-14 0c0 5.9 7 11 7 11Z" stroke="#4FC8EC" stroke-width="2"/><circle cx="12" cy="10" r="2.6" stroke="#4FC8EC" stroke-width="2"/></svg></div>
+          <div><b>Adres</b><span>Denizköşkler Mah. Mızrak Sk. No:3B<br>Avcılar / İSTANBUL</span></div>
+        </div>
+        <div class="crow">
+          <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z" stroke="#4FC8EC" stroke-width="2" stroke-linejoin="round"/></svg></div>
+          <div><b>Telefon</b><a href="tel:+902126950970">0212 695 09 70</a> · <a href="tel:+905354149707">0535 414 97 07</a></div>
+        </div>
+        <div class="crow">
+          <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" stroke="#4FC8EC" stroke-width="2"/><path d="m4 7 8 6 8-6" stroke="#4FC8EC" stroke-width="2"/></svg></div>
+          <div><b>E-posta</b><a href="mailto:info@kardanadambuz.com">info@kardanadambuz.com</a></div>
+        </div>
+        <div class="crow" style="border-bottom:none">
+          <div class="ci"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="#4FC8EC" stroke-width="2"/><path d="M12 7v5l3.5 2" stroke="#4FC8EC" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <div><b>Çalışma Saatleri</b><span>7 gün / 24 saat — hiç kapanmıyoruz.</span></div>
+        </div>
+      </div>
+      <div class="mapwrap">
+        <iframe
+          title="KardanAdam Buz — Denizköşkler Mah. Mızrak Sk. No:3B, Avcılar / İstanbul"
+          src="https://www.google.com/maps?q=Denizk%C3%B6%C5%9Fkler%20Mah.%20M%C4%B1zrak%20Sk.%20No%3A3B%2C%20Avc%C4%B1lar%2C%20%C4%B0stanbul&z=16&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen></iframe>
+        <a class="dir-btn" href="https://www.google.com/maps/dir/?api=1&destination=Denizk%C3%B6%C5%9Fkler%20Mah.%20M%C4%B1zrak%20Sk.%20No%3A3B%2C%20Avc%C4%B1lar%2C%20%C4%B0stanbul" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 2 22 12 12 22 2 12Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 13v-2a1 1 0 0 1 1-1h4M14 10l2 1.5L14 13" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Yol Tarifi Al
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap cols">
+    <div>
+      <b>KARDANADAM Buz İmalat & Satış</b><br>
+      Kardanadam Kardeşler Buz Üretim Tesisleri<br>
+      İşletme Kayıt No: TR-34-K-004445
+    </div>
+    <div>
+      Denizköşkler Mah. Mızrak Sk. No:3B<br>Avcılar / İSTANBUL<br>
+      <a href="tel:+902126950970">0212 695 09 70</a> · <a href="tel:+905354149707">0535 414 97 07</a>
+    </div>
+    <div>© 2009–2026 kardanadambuz.com<br>7/24 hizmetinizdeyiz.</div>
+  </div>
+</footer>
+
+<a class="wa-float" href="#" data-order="" aria-label="WhatsApp ile sipariş ver">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.2c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.5Z"/></svg>
+</a>
+<div class="wa-bar">
+  <a class="b-call" href="tel:+905354149707">📞 Hemen Ara</a>
+  <a class="b-wa" href="#" data-order="">🧊 WhatsApp Sipariş</a>
+</div>
+
+
+<!-- QUICK ORDER MODAL -->
+<div class="qo-overlay" id="qoOverlay" role="dialog" aria-modal="true" aria-labelledby="qoTitle">
+  <div class="qo">
+    <div class="qo-head">
+      <h3 id="qoTitle">Hızlı Sipariş</h3>
+      <button class="qo-close" id="qoClose" aria-label="Kapat">✕</button>
+    </div>
+    <div class="qo-steps">
+      <span><span class="sn">1</span>Ürün seç</span><span class="arr">→</span>
+      <span><span class="sn">2</span>Detay gir</span><span class="arr">→</span>
+      <span><span class="sn">3</span>WhatsApp'tan gönder</span>
+    </div>
+
+    <div class="qo-label">Ürün</div>
+    <div class="qo-prods" id="qoProds"></div>
+
+    <div class="qo-label">Miktar <span class="hint" id="qoHint"></span></div>
+    <div class="qty-row">
+      <button class="qty-btn" id="qtyMinus" aria-label="Azalt">−</button>
+      <div class="qty-disp"><b id="qtyMain">4 torba</b><span id="qtySub">= 16 kg</span></div>
+      <button class="qty-btn" id="qtyPlus" aria-label="Artır">+</button>
+    </div>
+    <div class="qo-chips" id="qoChips"></div>
+
+    <div class="qo-label">Teslim Tarihi <span class="hint">Önerilen: bugün</span></div>
+    <div class="qo-days">
+      <button class="qo-day sel" data-day="Bugün">BUGÜN</button>
+      <button class="qo-day" data-day="Yarın">YARIN</button>
+      <button class="qo-day" data-day="custom">📅 TARİH</button>
+    </div>
+    <div class="qo-date" id="qoDateWrap"><input type="date" class="qo-input" id="qoDate" aria-label="Teslim tarihi seç"></div>
+
+    <div class="qo-label">Teslimat Adresi</div>
+    <textarea class="qo-input" id="qoAddr" placeholder="Örn. Bar adı, mahalle, sokak, no — Beşiktaş / İstanbul" rows="3"></textarea>
+
+    <div class="qo-preview" id="qoPreview" aria-live="polite"></div>
+
+    <button class="qo-send" id="qoSend">
+      <svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Zm5.7 14.2c-.2.7-1.3 1.3-1.9 1.4-.5.1-1.1.1-1.8-.1-.4-.1-.9-.3-1.6-.6-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.4l.9 2.2c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.2 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.5Z"/></svg>
+      WhatsApp'tan Siparişi Gönder
+    </button>
+    <button class="qo-call" onclick="location.href='tel:+905354149707'">📞 Hemen Ara — 0535 414 97 07</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var WA = "905354149707";
+  var PRODUCTS = [
+    {id:"torba4",  name:"4 kg Torba Küp Buz",  unit:"torba", kg:4,    def:4,  min:1, chips:[2,4,10,25], note:"1 torba = 4 kg"},
+    {id:"mini650", name:"650 gr Mini Poşet",   unit:"poşet", kg:0.65, def:20, min:5, chips:[10,20,50,100], note:"1 poşet = 650 gr"},
+    {id:"bardak",  name:"Bardak Buz",          unit:"bardak",kg:0,    def:50, min:10,chips:[25,50,100,200], note:"servise hazır"},
+    {id:"kalip",   name:"Kalıp Buz",           unit:"kalıp", kg:0,    def:2,  min:1, chips:[1,2,5,10], note:"büyük boy kalıp"}
+  ];
+  var state = {p:PRODUCTS[0], qty:PRODUCTS[0].def, day:"Bugün", date:""};
+
+  var $ = function(id){return document.getElementById(id)};
+  var overlay=$("qoOverlay"), prodsEl=$("qoProds"), chipsEl=$("qoChips");
+
+  function fmtKg(n){ return (Math.round(n*100)/100).toString().replace(".", ","); }
+
+  function renderProds(){
+    prodsEl.innerHTML="";
+    PRODUCTS.forEach(function(p){
+      var b=document.createElement("button");
+      b.className="qo-prod"+(p.id===state.p.id?" sel":"");
+      b.innerHTML="<b>"+p.name+"</b><span>"+p.note+"</span>";
+      b.onclick=function(){ state.p=p; state.qty=p.def; renderProds(); renderQty(); };
+      prodsEl.appendChild(b);
+    });
+  }
+  function renderQty(){
+    var p=state.p;
+    $("qtyMain").textContent=state.qty+" "+p.unit;
+    $("qtySub").textContent = p.kg>0 ? "= "+fmtKg(state.qty*p.kg)+" kg" : "adet";
+    $("qoHint").textContent = p.note;
+    $("qtyMinus").disabled = state.qty<=p.min;
+    chipsEl.innerHTML="";
+    p.chips.forEach(function(c){
+      var b=document.createElement("button");
+      b.className="qo-chip";
+      b.textContent = p.kg>0 ? c+" "+p.unit+" ("+fmtKg(c*p.kg)+" kg)" : c+" "+p.unit;
+      b.onclick=function(){ state.qty=c; renderQty(); };
+      chipsEl.appendChild(b);
+    });
+    renderPreview();
+  }
+  function dayText(){
+    if(state.day==="custom"){
+      if(state.date){ var d=state.date.split("-"); return d[2]+"."+d[1]+"."+d[0]; }
+      return "Tarih seçilecek";
+    }
+    return state.day;
+  }
+  function buildMsg(){
+    var p=state.p;
+    var qty = state.qty+" "+p.unit+(p.kg>0?" ("+fmtKg(state.qty*p.kg)+" kg)":"");
+    var addr = $("qoAddr").value.trim() || "-";
+    return "Merhaba, sipariş vermek istiyorum:\n"+
+      "🧊 Ürün: "+p.name+"\n"+
+      "📦 Miktar: "+qty+"\n"+
+      "🗓 Teslimat: "+dayText()+"\n"+
+      "📍 Adres: "+addr+"\n\n"+
+      "Teyit edebilir misiniz?";
+  }
+  function renderPreview(){ $("qoPreview").textContent = buildMsg().replace(/\\n/g,"\n"); }
+
+  $("qtyMinus").onclick=function(){ if(state.qty>state.p.min){state.qty--; renderQty();} };
+  $("qtyPlus").onclick=function(){ state.qty++; renderQty(); };
+  $("qoAddr").addEventListener("input", renderPreview);
+
+  document.querySelectorAll(".qo-day").forEach(function(b){
+    b.onclick=function(){
+      document.querySelectorAll(".qo-day").forEach(function(x){x.classList.remove("sel")});
+      b.classList.add("sel");
+      state.day=b.dataset.day;
+      $("qoDateWrap").classList.toggle("show", state.day==="custom");
+      renderPreview();
+    };
+  });
+  $("qoDate").addEventListener("change", function(){ state.date=this.value; renderPreview(); });
+
+  $("qoSend").onclick=function(){
+    window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(buildMsg()), "_blank");
+  };
+
+  function openQO(pid){
+    if(pid){ var f=PRODUCTS.filter(function(x){return x.id===pid})[0]; if(f){ state.p=f; state.qty=f.def; } }
+    renderProds(); renderQty();
+    overlay.classList.add("open");
+    document.body.classList.add("qo-lock");
+  }
+  function closeQO(){ overlay.classList.remove("open"); document.body.classList.remove("qo-lock"); }
+  $("qoClose").onclick=closeQO;
+  overlay.addEventListener("click", function(e){ if(e.target===overlay) closeQO(); });
+  document.addEventListener("keydown", function(e){ if(e.key==="Escape") closeQO(); });
+
+  // intercept order CTAs
+  document.querySelectorAll("[data-order]").forEach(function(a){
+    a.addEventListener("click", function(e){ e.preventDefault(); openQO(a.dataset.order||null); });
+  });
+  window.openQO=openQO;
+})();
+</script>
+</body>
+</html>
